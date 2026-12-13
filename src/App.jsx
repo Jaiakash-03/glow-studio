@@ -1,4 +1,4 @@
-import { Routes, Route } from 'react-router-dom'
+import { Routes, Route, useLocation } from 'react-router-dom'
 import Header from './components/Header'
 import Footer from './components/Footer'
 import WhatsAppButton from './components/WhatsAppButton'
@@ -11,10 +11,13 @@ import AboutUs from './pages/AboutUs'
 import ContactUs from './pages/ContactUs'
 
 export default function App() {
+  const { pathname } = useLocation()
+  const isHome = pathname === '/'
+
   return (
     <>
       <Header />
-      <main className="container page-main">
+      <main className={isHome ? 'home-main' : 'container page-main'}>
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/services" element={<Services />} />
