@@ -20,3 +20,9 @@ body {
   margin: 0 auto;
   padding: 0 20px;
 }
+
+.page-main {
+  padding-top: 40px;
+  padding-bottom: 40px;
+  min-height: 60vh;
+}
