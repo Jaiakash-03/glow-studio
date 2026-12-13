@@ -1,0 +1,237 @@
+.about-hero {
+  background: linear-gradient(135deg, #fdf2f4 0%, #f3ece7 100%);
+  border-bottom: 1px solid var(--color-border);
+  padding: 48px 40px 49px;
+  text-align: center;
+}
+
+.about-hero-inner {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 9px;
+}
+
+.about-title {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 54.4px;
+  line-height: 1.22;
+  color: var(--color-ink);
+  margin-top: 8px;
+}
+
+/* Story */
+.about-story {
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 80px 20px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.about-photo {
+  aspect-ratio: 4 / 3;
+  border-radius: 22px;
+  overflow: hidden;
+  background: #f3ece7;
+  box-shadow: 0 10px 30px rgba(45, 34, 35, 0.08);
+}
+
+.about-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.about-story-text {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.about-story-text h2 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 38.4px;
+  line-height: 1.22;
+  color: var(--color-ink);
+  margin-top: 6px;
+}
+
+.about-story-text p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--color-nav);
+}
+
+.about-story-text .btn {
+  align-self: flex-start;
+  margin-top: 8px;
+}
+
+/* Team */
+.about-team {
+  background: #fdf2f4;
+  padding: 80px 20px;
+}
+
+.about-section-inner {
+  max-width: var(--container-width);
+  margin: 0 auto;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.team-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(45, 34, 35, 0.05);
+}
+
+.team-photo {
+  aspect-ratio: 1 / 1;
+  background: #f3ece7;
+}
+
+.team-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.team-body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  padding: 19px 20px 20px;
+  text-align: center;
+}
+
+.team-body h3 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 23.2px;
+  color: var(--color-ink);
+}
+
+.team-role {
+  font-weight: 600;
+  font-size: 14.4px;
+  color: #9b525e;
+}
+
+.team-bio {
+  margin-top: 4px;
+  font-size: 14.4px;
+  line-height: 1.6;
+  color: var(--color-nav);
+}
+
+/* Certifications */
+.about-certs {
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 80px 20px;
+}
+
+.cert-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.cert-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 29px 25px;
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: 14px;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(45, 34, 35, 0.05);
+}
+
+.cert-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 28px;
+  background: #fdf2f4;
+  border: 1px solid #f6e1e6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 8px;
+}
+
+.cert-icon img {
+  height: 22px;
+  width: auto;
+}
+
+.cert-card h3 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 23.2px;
+  line-height: 1.25;
+  color: var(--color-ink);
+  margin-top: 4px;
+}
+
+.cert-card p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--color-nav);
+}
+
+@media (max-width: 900px) {
+  .about-title {
+    font-size: 38px;
+  }
+
+  .about-hero {
+    padding: 40px 20px;
+  }
+
+  .about-story {
+    grid-template-columns: 1fr;
+    padding: 56px 20px;
+  }
+
+  .about-team,
+  .about-certs {
+    padding: 56px 20px;
+  }
+
+  .team-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .cert-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .team-grid {
+    grid-template-columns: 1fr;
+  }
+}

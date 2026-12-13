@@ -1,0 +1,261 @@
+.book-hero {
+  background: linear-gradient(135deg, #fdf2f4 0%, #f3ece7 100%);
+  border-bottom: 1px solid var(--color-border);
+  padding: 48px 40px 49px;
+  text-align: center;
+}
+
+.book-hero-inner {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 9px;
+}
+
+.book-title {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 54.4px;
+  line-height: 1.22;
+  color: var(--color-ink);
+  margin-top: 8px;
+}
+
+.book-layout {
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 80px 20px;
+  display: grid;
+  grid-template-columns: 1.45fr 0.95fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.book-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  min-width: 0;
+}
+
+.step-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 25px;
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: 14px;
+  box-shadow: 0 2px 5px rgba(45, 34, 35, 0.05);
+}
+
+.step-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 13px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.step-head > div {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.step-head h2 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 21.6px;
+  color: var(--color-ink);
+}
+
+.step-head p {
+  font-size: 13.8px;
+  color: #8b7a7c;
+}
+
+.step-num {
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+  border-radius: 16px;
+  background: var(--color-rose);
+  color: var(--color-white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 14.4px;
+}
+
+.service-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.service-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 15px;
+  background: #fbf7f4;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+}
+
+.service-row-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.service-row-info strong {
+  font-weight: 600;
+  font-size: 15.7px;
+  color: var(--color-ink);
+}
+
+.service-row-info span {
+  font-size: 13.4px;
+  color: #8b7a7c;
+}
+
+.service-row-info b {
+  font-weight: 700;
+  color: var(--color-ink);
+}
+
+.row-btn {
+  flex-shrink: 0;
+  padding: 9px 18px;
+  font-size: 14px;
+}
+
+.row-btn.selected {
+  background: var(--color-white);
+  color: var(--color-rose);
+  border-color: var(--color-rose);
+  box-shadow: none;
+}
+
+.field-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.time-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.time-slot {
+  padding: 11px 0;
+  border: 1px solid #d9c8be;
+  border-radius: 8px;
+  background: var(--color-white);
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: 13.8px;
+  color: var(--color-ink);
+  cursor: pointer;
+}
+
+.time-slot.active {
+  background: var(--color-rose);
+  border-color: var(--color-rose);
+  color: var(--color-white);
+}
+
+.type-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.type-option {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 13px;
+  border: 1px solid #d9c8be;
+  border-radius: 8px;
+  background: var(--color-white);
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 14.7px;
+  color: var(--color-ink);
+  cursor: pointer;
+}
+
+.type-option.active {
+  background: #fdf2f4;
+  border-color: var(--color-rose);
+  color: #9b525e;
+}
+
+.summary-box {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 16px 17px;
+  background: #fbf7f4;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  font-size: 14.7px;
+  line-height: 1.6;
+  color: var(--color-ink);
+}
+
+.book-aside-note {
+  font-size: 14px;
+  color: #8b7a7c;
+}
+
+@media (max-width: 1000px) {
+  .book-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .order-bag {
+    position: static;
+  }
+}
+
+@media (max-width: 900px) {
+  .book-title {
+    font-size: 38px;
+  }
+
+  .book-hero {
+    padding: 40px 20px;
+  }
+
+  .book-layout {
+    padding: 56px 20px;
+  }
+}
+
+@media (max-width: 560px) {
+  .field-grid,
+  .type-row {
+    grid-template-columns: 1fr;
+  }
+
+  .time-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .step-card {
+    padding: 20px;
+  }
+}
