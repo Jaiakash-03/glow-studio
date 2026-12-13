@@ -12,12 +12,12 @@ import ContactUs from './pages/ContactUs'
 
 export default function App() {
   const { pathname } = useLocation()
-  const isHome = pathname === '/'
+  const isFullWidth = pathname === '/' || pathname === '/services'
 
   return (
     <>
       <Header />
-      <main className={isHome ? 'home-main' : 'container page-main'}>
+      <main className={isFullWidth ? 'home-main' : 'container page-main'}>
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/services" element={<Services />} />
