@@ -1,0 +1,25 @@
+:root {
+  /* Colors (from Figma) */
+  --color-bg: #fbf7f4;
+  --color-header-bg: rgba(251, 247, 244, 0.94);
+  --color-border: #eadfd8;
+  --color-rose: #b96b78;
+  --color-gold: #c59b5f;
+  --color-gold-text: #a57c42;
+  --color-ink: #2d2223;
+  --color-nav: #5e4e50;
+  --color-white: #ffffff;
+  --color-rose-shadow: rgba(185, 107, 120, 0.25);
+
+  /* Gradients */
+  --gradient-logo: linear-gradient(135deg, #b96b78 0%, #c59b5f 100%);
+
+  /* Fonts */
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'DM Sans', sans-serif;
+
+  /* Layout */
+  --container-width: 1200px;
+  --radius-pill: 999px;
+  --header-blur: 12px;
+}
