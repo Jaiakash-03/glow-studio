@@ -12,7 +12,7 @@ import ContactUs from './pages/ContactUs'
 
 export default function App() {
   const { pathname } = useLocation()
-  const isFullWidth = ['/', '/services', '/products'].includes(pathname)
+  const isFullWidth = ['/', '/services', '/products', '/gallery'].includes(pathname)
 
   return (
     <>
