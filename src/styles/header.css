@@ -126,3 +126,25 @@
     gap: 16px;
   }
 }
+
+@media (max-width: 560px) {
+  .site-header {
+    padding: 0 12px;
+  }
+
+  .header-inner {
+    padding: 12px 8px;
+  }
+
+  .main-nav {
+    gap: 10px 14px;
+  }
+
+  .nav-link {
+    font-size: 14px;
+  }
+
+  .logo-name {
+    font-size: 16px;
+  }
+}

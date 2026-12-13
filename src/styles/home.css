@@ -545,3 +545,53 @@
     padding: 28px 22px;
   }
 }
+
+/* Mobile refinements */
+@media (max-width: 560px) {
+  .hero {
+    padding: 48px 0 0;
+  }
+
+  .hero-title {
+    font-size: 36px;
+  }
+
+  .hero-text {
+    font-size: 16px;
+  }
+
+  .hero-actions .btn {
+    flex: 1 1 100%;
+  }
+
+  .hero-info {
+    gap: 12px;
+  }
+
+  .hero-badge {
+    left: 12px;
+    padding: 10px 14px;
+  }
+
+  .section-title,
+  .cta-card h2 {
+    font-size: 30px;
+  }
+
+  .testimonial-card {
+    padding: 28px 22px;
+  }
+
+  .quote {
+    font-size: 18px;
+  }
+
+  .service-price {
+    font-size: 19px;
+  }
+
+  .btn {
+    white-space: normal;
+    padding: 12px 20px;
+  }
+}
